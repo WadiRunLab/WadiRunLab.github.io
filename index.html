@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WadiRunLab: physics lectures and labs</title>
+<meta name="description" content="College physics that you can try out yourself: 32 interactive chapters and 19 experiments.">
+<meta property="og:title" content="WadiRunLab">
+<meta property="og:description" content="College physics that you can try out yourself: 32 interactive chapters and 19 experiments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wadirunlab.github.io/">
+<meta property="og:image" content="https://wadirunlab.github.io/assets/share.jpg">
+<meta name="theme-color" content="#07070d">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<style>
+:root { color-scheme: dark; --head: "DIN Alternate", Bahnschrift, "Segoe UI", Roboto, system-ui, sans-serif; --sky: #6fe3ff; --mint: #7df0b2; }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: #07070d; color: #fff; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+h1, h2, p { margin: 0; } h1, h2 { font-family: var(--head); font-weight: 700; }
+.top, .ways, footer { width: min(1120px, 100% - 2 * max(20px, env(safe-area-inset-left, 0px))); margin-inline: auto; }
+.top { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 30px); padding: clamp(18px, 4.6vh, 46px) 0 clamp(16px, 3.4vh, 32px); }
+.logo { flex: none; width: clamp(92px, 14vw, 172px); height: auto; margin: -6px 0 -6px -8px; }
+h1 { font-size: clamp(38px, 6.6vw, 82px); line-height: 1; letter-spacing: -.01em; }
+.top p { margin-top: clamp(6px, 1.2vh, 14px); font-size: clamp(17px, 1.75vw, 22px); line-height: 1.4; color: #cfd2e2; text-wrap: balance; }
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.way { display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: #13141f; color: #fff; text-decoration: none; box-shadow: 0 0 0 1px rgba(255, 255, 255, .09); transition: box-shadow .25s; }
+.pic { display: block; overflow: hidden; } .pic img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.text { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 20px 24px 24px; }
+h2 { font-size: clamp(29px, 3.1vw, 40px); line-height: 1.1; }
+.text p { margin: 8px 0 20px; color: #c6c9da; text-wrap: pretty; }
+.go { margin-top: auto; padding: 12px 22px; border-radius: 9px; background: var(--c); color: #05212a; font-weight: 700; }
+.lectures { --c: var(--sky); } .labs { --c: var(--mint); }
+.way:hover, .way:focus-visible { box-shadow: 0 0 0 2px var(--c), 0 14px 50px -12px var(--c); } .way:hover img { transform: scale(1.035); }
+.way:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+footer { padding: 26px 0 30px; margin-top: auto; }
+.owner { display: flex; align-items: center; gap: 14px; font-size: 15.5px; font-weight: 600; } .owner img { flex: none; border-radius: 11px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .12); }
+.light { animation: around 6.5s calc(var(--i) * .5s) infinite both; } @keyframes around { 0%, 34%, 100% { opacity: .62; } 9% { opacity: 1; } }
+@media (max-width: 640px) { h1 { font-size: clamp(31px, 10vw, 48px); } .logo { width: clamp(78px, 23vw, 112px); } .labs .pic img { object-position: 50% 96%; } .ways { grid-template-columns: 1fr; gap: 14px; } .pic img { aspect-ratio: 5 / 2; } .text { padding: 14px 18px 18px; } .text p { margin: 4px 0 14px; font-size: 16px; line-height: 1.45; } .go { padding: 11px 20px; } }
+@media (prefers-reduced-motion: reduce) { .light { animation: none; } .pic img, .way { transition: none; } .way:hover img { transform: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+<svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="m"><stop stop-color="#6fe3ff" stop-opacity="0.22"/><stop offset=".35" stop-color="#6fe3ff" stop-opacity="0.08"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></radialGradient><radialGradient id="w"><stop stop-color="#fff" stop-opacity="0.7"/><stop offset=".35" stop-color="#fff" stop-opacity="0.27"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="g0"><stop stop-color="#3d00ff" stop-opacity="0.8"/><stop offset=".35" stop-color="#3d00ff" stop-opacity="0.3"/><stop offset="1" stop-color="#3d00ff" stop-opacity="0"/></radialGradient><radialGradient id="g1"><stop stop-color="#003bff" stop-opacity="0.8"/><stop offset=".35" stop-color="#003bff" stop-opacity="0.3"/><stop offset="1" stop-color="#003bff" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop stop-color="#0097ff" stop-opacity="0.8"/><stop offset=".35" stop-color="#0097ff" stop-opacity="0.3"/><stop offset="1" stop-color="#0097ff" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop stop-color="#00e6ff" stop-opacity="0.8"/><stop offset=".35" stop-color="#00e6ff" stop-opacity="0.3"/><stop offset="1" stop-color="#00e6ff" stop-opacity="0"/></radialGradient><radialGradient id="g4"><stop stop-color="#00ff7b" stop-opacity="0.8"/><stop offset=".35" stop-color="#00ff7b" stop-opacity="0.3"/><stop offset="1" stop-color="#00ff7b" stop-opacity="0"/></radialGradient><radialGradient id="g5"><stop stop-color="#36ff00" stop-opacity="0.8"/><stop offset=".35" stop-color="#36ff00" stop-opacity="0.3"/><stop offset="1" stop-color="#36ff00" stop-opacity="0"/></radialGradient><radialGradient id="g6"><stop stop-color="#7bff00" stop-opacity="0.8"/><stop offset=".35" stop-color="#7bff00" stop-opacity="0.3"/><stop offset="1" stop-color="#7bff00" stop-opacity="0"/></radialGradient><radialGradient id="g7"><stop stop-color="#b6ff00" stop-opacity="0.8"/><stop offset=".35" stop-color="#b6ff00" stop-opacity="0.3"/><stop offset="1" stop-color="#b6ff00" stop-opacity="0"/></radialGradient><radialGradient id="g8"><stop stop-color="#edff00" stop-opacity="0.8"/><stop offset=".35" stop-color="#edff00" stop-opacity="0.3"/><stop offset="1" stop-color="#edff00" stop-opacity="0"/></radialGradient><radialGradient id="g9"><stop stop-color="#ffd900" stop-opacity="0.8"/><stop offset=".35" stop-color="#ffd900" stop-opacity="0.3"/><stop offset="1" stop-color="#ffd900" stop-opacity="0"/></radialGradient><radialGradient id="g10"><stop stop-color="#ff9b00" stop-opacity="0.8"/><stop offset=".35" stop-color="#ff9b00" stop-opacity="0.3"/><stop offset="1" stop-color="#ff9b00" stop-opacity="0"/></radialGradient><radialGradient id="g11"><stop stop-color="#ff5700" stop-opacity="0.8"/><stop offset=".35" stop-color="#ff5700" stop-opacity="0.3"/><stop offset="1" stop-color="#ff5700" stop-opacity="0"/></radialGradient><radialGradient id="g12"><stop stop-color="#ff0000" stop-opacity="0.8"/><stop offset=".35" stop-color="#ff0000" stop-opacity="0.3"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient></defs><circle cx="50" cy="50" r="45.6" fill="url(#m)"/><g stroke-width="1.5" stroke-opacity=".62"><path d="M50 50L50 17.32" stroke="#3d00ff"/><path d="M50 50L67.66 21.06" stroke="#003bff"/><path d="M50 50L81.27 31.44" stroke="#0097ff"/><path d="M50 50L87.72 46.06" stroke="#00e6ff"/><path d="M50 50L85.53 61.59" stroke="#00ff7b"/><path d="M50 50L75.2 74.46" stroke="#36ff00"/><path d="M50 50L59.09 81.73" stroke="#7bff00"/><path d="M50 50L40.91 81.73" stroke="#b6ff00"/><path d="M50 50L24.8 74.46" stroke="#edff00"/><path d="M50 50L14.47 61.59" stroke="#ffd900"/><path d="M50 50L12.28 46.06" stroke="#ff9b00"/><path d="M50 50L18.73 31.44" stroke="#ff5700"/><path d="M50 50L32.34 21.06" stroke="#ff0000"/></g><circle class="light" style="--i:0" cx="50" cy="17.32" r="12.92" fill="url(#g0)"/><circle class="light" style="--i:1" cx="67.66" cy="21.06" r="12.92" fill="url(#g1)"/><circle class="light" style="--i:2" cx="81.27" cy="31.44" r="12.92" fill="url(#g2)"/><circle class="light" style="--i:3" cx="87.72" cy="46.06" r="12.92" fill="url(#g3)"/><circle class="light" style="--i:4" cx="85.53" cy="61.59" r="12.92" fill="url(#g4)"/><circle class="light" style="--i:5" cx="75.2" cy="74.46" r="12.92" fill="url(#g5)"/><circle class="light" style="--i:6" cx="59.09" cy="81.73" r="12.92" fill="url(#g6)"/><circle class="light" style="--i:7" cx="40.91" cy="81.73" r="12.92" fill="url(#g7)"/><circle class="light" style="--i:8" cx="24.8" cy="74.46" r="12.92" fill="url(#g8)"/><circle class="light" style="--i:9" cx="14.47" cy="61.59" r="12.92" fill="url(#g9)"/><circle class="light" style="--i:10" cx="12.28" cy="46.06" r="12.92" fill="url(#g10)"/><circle class="light" style="--i:11" cx="18.73" cy="31.44" r="12.92" fill="url(#g11)"/><circle class="light" style="--i:12" cx="32.34" cy="21.06" r="12.92" fill="url(#g12)"/><circle cx="50" cy="17.32" r="3.88" fill="#9473ff"/><circle cx="67.66" cy="21.06" r="3.88" fill="#7393ff"/><circle cx="81.27" cy="31.44" r="3.88" fill="#73c6ff"/><circle cx="87.72" cy="46.06" r="3.88" fill="#73f1ff"/><circle cx="85.53" cy="61.59" r="3.88" fill="#73ffb6"/><circle cx="75.2" cy="74.46" r="3.88" fill="#90ff73"/><circle cx="59.09" cy="81.73" r="3.88" fill="#b6ff73"/><circle cx="40.91" cy="81.73" r="3.88" fill="#d7ff73"/><circle cx="24.8" cy="74.46" r="3.88" fill="#f5ff73"/><circle cx="14.47" cy="61.59" r="3.88" fill="#ffea73"/><circle cx="12.28" cy="46.06" r="3.88" fill="#ffc873"/><circle cx="18.73" cy="31.44" r="3.88" fill="#ffa373"/><circle cx="32.34" cy="21.06" r="3.88" fill="#ff7373"/><circle cx="50" cy="50" r="19" fill="url(#w)"/><circle cx="50" cy="50" r="4.75" fill="#fff"/></svg>
+<div><h1>WadiRunLab</h1><p>College physics that you can try out yourself.</p></div>
+</header>
+<main class="ways">
+<a class="way lectures" href="https://wadirunlab.github.io/physics-lessons/">
+<div class="pic"><img src="assets/lectures.jpg" alt="" width="1280" height="800"></div>
+<div class="text"><h2>Lectures</h2><p>All 32 chapters of OpenStax College Physics 2e, with experiments, problems and solved examples at the whiteboard.</p><span class="go">Open the lectures</span></div>
+</a>
+<a class="way labs" href="https://wadirunlab.github.io/virtual-physics-lab/">
+<div class="pic"><img src="assets/labs.jpg" alt="" width="1280" height="800"></div>
+<div class="text"><h2>Labs</h2><p>Nineteen experiments. Set up the equipment, take readings, draw the graphs and hand in a report.</p><span class="go">Open the labs</span></div>
+</a>
+</main>
+<footer><p class="owner"><img src="assets/logo.svg" alt="" width="52" height="52"><span>WadiRunLab is owned and run by Prof.&nbsp;Mahmoud&nbsp;Hammouri.</span></p></footer>
+</body>
+</html>
